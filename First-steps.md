@@ -11,6 +11,11 @@ However our idea is to have the next statements true about the body of the loop:
 - References to ‘i’ didn’t escape before the loop.
 - No weird goto's allowed.
 
+The number of current matches on various projects:
+- xerces - 8 (2*4)
+- bitcoin - 41
+- curl - 4 (2*2)
+
 Technical questions:
 - is it correct to identify the CFG block of the loops by the implemented RecursiveASTVisitor?
 - are the matcher statements OK to have the defining rules?
