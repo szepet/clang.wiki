@@ -19,4 +19,4 @@ The number of current matches on various projects:
 Technical questions:
 - is it correct to identify the CFG block of the loops by the implemented RecursiveASTVisitor?
 - are the matcher statements OK to have the defining rules?
-- How to evaluate an SVal or get a trivially known expressions value? Eg.: `int k = 2; k` If I match the variable k then how to get its value (its trivially 2)
+- How to evaluate an SVal or get a trivially known expressions value? Eg.: `int k = 2; k` If I match the variable k then how to get its value (which is trivially 2 and the analyzer should have know this in form of some constraints I suppose)
