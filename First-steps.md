@@ -14,5 +14,4 @@ However our idea is to have the next statements true about the body of the loop:
 Technical questions:
 - is it correct to identify the CFG block of the loops by the implemented RecursiveASTVisitor?
 - are the matcher statements OK to have the defining rules?
-- How to evaluate an SVal or get a trivially known expressions value? Eg.: If I match the variable k then how to get its value (its trivially 2)
-`int k = 2; k`
+- How to evaluate an SVal or get a trivially known expressions value? Eg.: `int k = 2; k` If I match the variable k then how to get its value (its trivially 2)
